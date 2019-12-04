@@ -40,3 +40,6 @@
     + Refresh Token이 만료된 경우, LOGOUT
     + 만료되지 않은 경우, 정상 Access Token을 저장한다. END
 
+## 구현법
+* Redux
+* Axios
